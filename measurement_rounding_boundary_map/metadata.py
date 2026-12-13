@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Comparer l’acceptation avant et après arrondi décimal', 'en': 'Compare acceptance before and after decimal rounding', 'es': 'Comparar aceptación antes y después del redondeo decimal'}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "measurement-rounding-boundary-map"
+version = "0.1.0a1"
+description = "FR: Comparer l’acceptation avant et après arrondi décimal | EN: Compare acceptance before and after decimal rounding | ES: Comparar aceptación antes y después del redondeo decimal"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+measurement-rounding-boundary-map = "measurement_rounding_boundary_map.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["measurement_rounding_boundary_map*"]
